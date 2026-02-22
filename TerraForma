@@ -1,0 +1,41 @@
+{
+  "chain_name": "TerraForma Land",
+  "chain_id": 88776,
+  "symbol": "TERRA",
+  "decimals": 18,
+  "programming_language": "Kotlin",
+  
+  "supply": {
+    "genesis_supply": 3000000,
+    "max_supply": 15000000,
+    "circulating_supply": 3000000
+  },
+  
+  "block_details": {
+    "block_time": 10,
+    "block_reward": 10,
+    "halving_interval": 210000,
+    "halving_count": 0,
+    "current_block_reward": 10
+  },
+  
+  "consensus": {
+    "type": "Proof of Location",
+    "validators": 21,
+    "minimum_stake": 30000
+  },
+  
+  "network": {
+    "network_type": "testnet",
+    "launch_date": "2026-02-21",
+    "rpc_url": "https://terraforma.testnet.canopy.network",
+    "explorer_url": "https://explorer.terraforma.network"
+  },
+  
+  "project_info": {
+    "creator": "Misagh95",
+    "github": "https://github.com/Misagh95",
+    "description": "Real estate and land registry blockchain",
+    "category": "RealEstate"
+  }
+}
